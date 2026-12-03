@@ -10,7 +10,7 @@
   </p>
 </div>
 
-本项目基于源项目：KuroCat:https://github.com/qianyiai/KuroCat  <br>
+本项目基于源项目进行二次开发：KuroCat:https://github.com/qianyiai/KuroCat  <br>
 内部预置雅思词汇来源：MyIELTS:https://github.com/hefengxian/my-ielts <br>
 
 本项目仅用于个人学习使用，请勿用于商业用途，大家可以多多Star源项目KuroCat和MyIELTS
