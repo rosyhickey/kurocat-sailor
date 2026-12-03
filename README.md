@@ -15,3 +15,66 @@
 
 本项目仅用于个人学习使用，请勿用于商业用途，大家可以多多Star源项目KuroCat和MyIELTS
 </div>
+
+
+<div align="center">
+  <h2>新增单词弹出学习功能</h2>
+  
+<img width="324" height="434" alt="20261203-142933" src="https://github.com/user-attachments/assets/6f4b42f6-4313-4635-9a19-8d02c0884e60" />
+
+<img width="834" height="730" alt="20261203-143205" src="https://github.com/user-attachments/assets/233c3aa8-5cf2-4075-8e6c-a490749a1b14" />
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
